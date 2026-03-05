@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sowkya P L | Full Stack Developer & AI/ML Enthusiast</title>
+  <meta name="description" content="Portfolio of Sowkya P L - Final Year CSE Student, Full Stack Developer, AI/ML Enthusiast and Data Analyst based in Bengaluru.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ANIMATED BACKGROUND CANVAS -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- FLOATING PARTICLES -->
+  <div id="particles"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home">
+    <div class="hero-blob blob1"></div>
+    <div class="hero-blob blob2"></div>
+    <div class="hero-content">
+      <!-- Name animates via JS -->
+      <h1 class="hero-name" id="heroName" aria-label="SOWKYA PL"></h1>
+
+      <p class="hero-sub">Full Stack Developer · <span>AI/ML Enthusiast</span> · Data Analyst</p>
+      <div class="hero-divider"></div>
+      <p class="hero-bio">
+        Final-year Computer Science Engineering student with a CGPA of 8.93, passionate about building reliable,
+        performance-oriented, and impactful technology solutions.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about">
+    <span class="section-tag">01 // About</span>
+    <h2 class="section-title">Who I Am</h2>
+    <div class="section-line"></div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm <strong>Sowkya P L</strong>, a final-year Computer Science Engineering student at CMR University,
+          Bengaluru. I'm driven by a deep curiosity for how technology can solve real-world problems.</p>
+        <p>My expertise spans <strong>full-stack web development</strong>, <strong>machine learning</strong>, and
+          <strong>data analysis</strong> — bringing both front-end polish and back-end robustness to every project.</p>
+        <p>I believe in <strong>clean code, system-level thinking</strong>, and continuously learning from challenges.
+          My goal is to contribute to dynamic, growth-focused teams where innovation is the norm.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION SECTION ===== -->
+  <section id="education">
+    <span class="section-tag">02 // Education</span>
+    <div class="section-line"></div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-year">2022 – 2026</div>
+          <h3>B.Tech in Computer Science Engineering</h3>
+          <h4>CMR University, Bengaluru</h4>
+          <span class="timeline-grade">CGPA: 8.93</span>
+          <p style="margin-top:12px;font-size:0.83rem;color:var(--text2);">
+            Specializing in Full Stack Development and AI/ML applications with hands-on project experience.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-2">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-year">Pre-University</div>
+          <h3>PCMB – Science Stream</h3>
+          <h4>Sri Narayana PU College</h4>
+          <span class="timeline-grade">93%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section id="experience">
+    <span class="section-tag">03 // Experience</span>
+    <h2 class="section-title">Work Experience</h2>
+    <div class="section-line"></div>
+
+    <div class="exp-card reveal">
+      <div class="exp-header">
+        <div>
+          <div class="exp-title">Data Science & AI/ML Intern</div>
+          <div class="exp-company">YBI Foundation</div>
+        </div>
+        <span class="exp-badge">Internship</span>
+      </div>
+      <ul class="exp-list">
+        <li>Performed data preprocessing and exploratory data analysis (EDA) on real-world datasets</li>
+        <li>Implemented and evaluated machine learning algorithms using Python (scikit-learn, pandas, numpy)</li>
+        <li>Applied model training and performance evaluation techniques for classification and regression tasks</li>
+        <li>Gained hands-on experience with structured data pipelines and feature engineering workflows</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills">
+    <span class="section-tag">04 // Skills</span>
+    <h2 class="section-title">Tech Stack</h2>
+    <div class="section-line"></div>
+
+    <div class="skills-grid">
+      <div class="skill-category reveal">
+        <div class="skill-cat-title">Languages</div>
+        <div class="skill-chips">
+          <span class="chip">C</span>
+          <span class="chip">Python</span>
+          <span class="chip">Java</span>
+          <span class="chip">SQL</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-1">
+        <div class="skill-cat-title">Web Technologies</div>
+        <div class="skill-chips">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">React.js</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">Flask</span>
+          <span class="chip">REST APIs</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-2">
+        <div class="skill-cat-title">Databases</div>
+        <div class="skill-chips">
+          <span class="chip">MySQL</span>
+          <span class="chip">MongoDB</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-3">
+        <div class="skill-cat-title">AI / ML & Data</div>
+        <div class="skill-chips">
+          <span class="chip">Pandas</span>
+          <span class="chip">NumPy</span>
+          <span class="chip">Scikit-learn</span>
+          <span class="chip">CNN</span>
+          <span class="chip">LSTM</span>
+          <span class="chip">TensorFlow</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-1">
+        <div class="skill-cat-title">Tools & Platforms</div>
+        <div class="skill-chips">
+          <span class="chip">VS Code</span>
+          <span class="chip">Git</span>
+          <span class="chip">GitHub</span>
+          <span class="chip">Figma</span>
+          <span class="chip">Android Studio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects">
+    <span class="section-tag">05 // Projects</span>
+    <h2 class="section-title">What I've Built</h2>
+    <div class="section-line"></div>
+
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-num">01</div>
+        <div class="project-icon">🧠</div>
+        <div class="project-title">Epileptic Seizure Detection Using Deep Learning</div>
+        <div class="project-desc">
+          Hybrid CNN–LSTM model for detecting epileptic seizures from EEG signals.
+          Integrated into a Flask web app for real-time prediction with a clean user interface.
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">TensorFlow</span>
+          <span class="project-tag">CNN-LSTM</span>
+          <span class="project-tag">Flask</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-num">02</div>
+        <div class="project-icon">✅</div>
+        <div class="project-title">AI-Enhanced Task Management System</div>
+        <div class="project-desc">
+          Full-stack application with complete CRUD functionality and AI-driven task priority
+          recommendations that intelligently organizes your workflow.
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">HTML/CSS/JS</span>
+          <span class="project-tag">Python</span>
+          <span class="project-tag">ML</span>
+          <span class="project-tag">Flask</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-num">03</div>
+        <div class="project-icon">🎬</div>
+        <div class="project-title">Movie Recommendation System</div>
+        <div class="project-desc">
+          Content-based recommendation engine using similarity scoring and feature engineering
+          to deliver personalized movie suggestions from a rich dataset.
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">Pandas</span>
+          <span class="project-tag">Scikit-learn</span>
+          <span class="project-tag">NLP</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact">
+    <span class="section-tag">06 // Contact</span>
+    <h2 class="section-title">Let's Connect</h2>
+    <div class="section-line"></div>
+
+    <div class="contact-wrapper">
+      <div class="contact-info reveal">
+        <a href="mailto:sowkyar7@gmail.com" class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div class="contact-item-text">
+            <label>Email</label>
+            <span>sowkyar7@gmail.com</span>
+          </div>
+        </a>
+        <a href="tel:8618835228" class="contact-item">
+          <div class="contact-icon">📱</div>
+          <div class="contact-item-text">
+            <label>Phone</label>
+            <span>+91 8618835228</span>
+          </div>
+        </a>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-item-text">
+            <label>Location</label>
+            <span>Bengaluru, Karnataka</span>
+          </div>
+        </div>
+        <a href="https://www.linkedin.com/in/sowkya-pl/" target="_blank" class="contact-item">
+          <div class="contact-icon">💼</div>
+          <div class="contact-item-text">
+            <label>LinkedIn</label>
+            <span>linkedin.com/in/sowkya-pl</span>
+          </div>
+        </a>
+        <a href="https://github.com/SowkyaPL" target="_blank" class="contact-item">
+          <div class="contact-icon">🐙</div>
+          <div class="contact-item-text">
+            <label>GitHub</label>
+            <span>github.com/SowkyaPL</span>
+          </div>
+        </a>
+      </div>
+
+      <form class="contact-form reveal reveal-delay-2" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" id="formName" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="formEmail" placeholder="your@email.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" id="formSubject" placeholder="What's this about?">
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="formMessage" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary submit-btn">Send Message →</button>
+        <div class="form-status" id="formStatus"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-copy">© 2026 <strong>Sowkya P L</strong> · All rights reserved</div>
+    <div class="footer-tagline">Built with Passion & Clean Code ✦</div>
+    <div class="social-links">
+      <a href="https://github.com/SowkyaPL" target="_blank" class="social-link" title="GitHub">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+        </svg>
+      </a>
+      <a href="https://www.linkedin.com/in/sowkya-pl/" target="_blank" class="social-link" title="LinkedIn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+        </svg>
+      </a>
+      <a href="mailto:sowkyar7@gmail.com" class="social-link" title="Email">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+          <polyline points="22,6 12,13 2,6"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
